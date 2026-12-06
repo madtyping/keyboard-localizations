@@ -3,14 +3,14 @@
   "version": "0.2.1",
   "description": "Keyboard layout definitions and types for physical and logical keyboard layouts",
   "type": "module",
-  "main": "dist/index.cjs.js",
+  "main": "dist/index.cjs",
   "module": "dist/index.es.js",
   "types": "dist/index.d.ts",
   "exports": {
     ".": {
       "types": "./dist/index.d.ts",
       "import": "./dist/index.es.js",
-      "require": "./dist/index.cjs.js"
+      "require": "./dist/index.cjs"
     }
   },
   "files": [
@@ -43,11 +43,11 @@
   },
   "homepage": "https://github.com/madtyping/keyboard-localizations#readme",
   "devDependencies": {
-    "@types/node": "^24.2.1",
-    "typescript": "^5.9.2",
-    "vite": "^7.3.3"
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1"
   },
   "engines": {
-    "node": ">=22.0.0"
+    "node": ">=26.14.0"
   }
 }

@@ -1,11 +1,17 @@
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
+import {createRequire} from 'node:module';
 import test from 'node:test';
 
 import {
   getKeyboardLocalizationById,
   keyboardLocalizations,
-} from '../dist/index.es.js';
+} from '@madtyping/keyboard-localizations';
+
+test('exposes keyboard layouts through the CommonJS entry point', () => {
+  const cjs = createRequire(import.meta.url)('@madtyping/keyboard-localizations');
+  assert.deepEqual(cjs.keyboardLocalizations, keyboardLocalizations);
+});
 
 const requestedLayouts = [
   ['en-us-ansi-windows', 'windows', 'ansi'],
