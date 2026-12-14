@@ -1,4 +1,4 @@
-import { KeyboardLayout, PhysicalLayout, LogicalLayout, KeyMapping, CharacterMapping } from './types';
+import type { KeyboardLayout, PhysicalLayout, LogicalLayout, KeyMapping, CharacterMapping } from './types.js';
 
 
 export const modifierCodes = new Map<string, string>();

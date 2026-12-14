@@ -1,5 +1,5 @@
 import {ansiPhysicalLayout} from '../physicalLayouts';
-import type {KeyboardLayout} from '../types';
+import type {KeyboardLayout} from '../types.js';
 
 import {enUSAnsiWindowsLogicalLayout} from './en-us-logical';
 

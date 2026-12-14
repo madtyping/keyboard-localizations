@@ -1,4 +1,4 @@
-import type {CharacterMapping, KeyMapping, LogicalLayout} from '../types';
+import type {CharacterMapping, KeyMapping, LogicalLayout} from '../types.js';
 
 const shift = 'ShiftLeft';
 const capsLock = 'CapsLock';

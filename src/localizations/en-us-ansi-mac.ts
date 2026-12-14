@@ -1,5 +1,5 @@
 import {ansiMacPhysicalLayout} from '../physicalLayouts';
-import type {KeyboardLayout} from '../types';
+import type {KeyboardLayout} from '../types.js';
 
 import {enUSAnsiMacLogicalLayout} from './en-us-logical';
 

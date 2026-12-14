@@ -1,5 +1,5 @@
 import {isoPhysicalLayout} from '../physicalLayouts';
-import type {KeyboardLayout} from '../types';
+import type {KeyboardLayout} from '../types.js';
 
 export const azertyFrIsoWindows: KeyboardLayout = {
   "label": "AZERTY (French) - ISO (windows)",
@@ -57,6 +57,16 @@ export const azertyFrIsoWindows: KeyboardLayout = {
               "CapsLock"
             ]
           ]
+        },
+        {
+          "char": "~",
+          "modifiers": [
+            [
+              "ControlLeft",
+              "AltRight"
+            ]
+          ],
+          "isDead": true
         }
       ]
     },
@@ -76,15 +86,6 @@ export const azertyFrIsoWindows: KeyboardLayout = {
             ],
             [
               "CapsLock"
-            ]
-          ]
-        },
-        {
-          "char": "~",
-          "modifiers": [
-            [
-              "ControlLeft",
-              "AltRight"
             ]
           ]
         },
@@ -207,6 +208,16 @@ export const azertyFrIsoWindows: KeyboardLayout = {
               "CapsLock"
             ]
           ]
+        },
+        {
+          "char": "`",
+          "modifiers": [
+            [
+              "ControlLeft",
+              "AltRight"
+            ]
+          ],
+          "isDead": true
         }
       ]
     },
@@ -226,15 +237,6 @@ export const azertyFrIsoWindows: KeyboardLayout = {
             ],
             [
               "CapsLock"
-            ]
-          ]
-        },
-        {
-          "char": "`",
-          "modifiers": [
-            [
-              "ControlLeft",
-              "AltRight"
             ]
           ]
         },
@@ -1111,6 +1113,18 @@ export const azertyFrIsoWindows: KeyboardLayout = {
           "char": "̂",
           "modifiers": [
             []
+          ],
+          "isDead": true
+        },
+        {
+          "char": "̈",
+          "modifiers": [
+            [
+              "ShiftLeft"
+            ],
+            [
+              "ShiftRight"
+            ]
           ],
           "isDead": true
         }

@@ -5,6 +5,8 @@ import {ansiMacPhysicalLayout} from './ansiMac.js';
 import {isoPhysicalLayout} from './iso.js';
 import {isoMacPhysicalLayout} from './isoMac.js';
 import {jisPhysicalLayout} from './jis.js';
+import {jisMacPhysicalLayout} from './jisMac.js';
+import {abnt2PhysicalLayout} from './abnt2.js';
 
 export {
   ansiPhysicalLayout,
@@ -12,6 +14,8 @@ export {
   isoPhysicalLayout,
   isoMacPhysicalLayout,
   jisPhysicalLayout,
+  jisMacPhysicalLayout,
+  abnt2PhysicalLayout,
 };
 
 export const physicalLayouts: PhysicalLayout[] = [
@@ -20,4 +24,6 @@ export const physicalLayouts: PhysicalLayout[] = [
   ansiMacPhysicalLayout,
   isoMacPhysicalLayout,
   jisPhysicalLayout,
+  abnt2PhysicalLayout,
+  jisMacPhysicalLayout,
 ];

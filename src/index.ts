@@ -1,18 +1,11 @@
-// Export all types
-export * from './types';
-export * from './baseKeyCodes';
-export * from './enterShapes';
-
-// Export layout data
-export * from './physicalLayouts';
-export * from './localizations';
-
-// Export utility functions
-export * from './utils';
+export * from './core.js';
+export * from './localizations/index.js';
+export * from './presets.js';
 
 // Main function to get keyboard layouts
-import {getKeyboardLocalizationById} from './localizations';
+import {getKeyboardLocalizationById} from './localizations/index.js';
+import type {KeyboardLayout} from './types.js';
 
-export function getKeyboardLayout(id: string) {
+export function getKeyboardLayout(id: string): KeyboardLayout | undefined {
   return getKeyboardLocalizationById(id);
 }

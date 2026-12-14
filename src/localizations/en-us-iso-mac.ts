@@ -1,5 +1,5 @@
 import {isoMacPhysicalLayout} from '../physicalLayouts';
-import type {KeyboardLayout} from '../types';
+import type {KeyboardLayout} from '../types.js';
 
 import {enUSIsoMacLogicalLayout} from './en-us-logical';
 

@@ -1,5 +1,6 @@
 .env
 .npmrc
+/docs/
 
 # Dependencies
 node_modules/

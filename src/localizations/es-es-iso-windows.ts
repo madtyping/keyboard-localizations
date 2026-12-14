@@ -1,5 +1,5 @@
 import {isoPhysicalLayout} from '../physicalLayouts';
-import type {KeyboardLayout} from '../types';
+import type {KeyboardLayout} from '../types.js';
 
 
 export const esEsIsoWindows: KeyboardLayout = {
@@ -195,16 +195,14 @@ export const esEsIsoWindows: KeyboardLayout = {
           "isDead": true
         },
         {
-          "char": "̃",
+          "char": "̂",
           "modifiers": [
-            []
-          ],
-          "isDead": true
-        },
-        {
-          "char": "̧",
-          "modifiers": [
-            []
+            [
+              "ShiftLeft"
+            ],
+            [
+              "ShiftRight"
+            ]
           ],
           "isDead": true
         },
@@ -568,8 +566,7 @@ export const esEsIsoWindows: KeyboardLayout = {
           "char": "ç",
           "modifiers": [
             []
-          ],
-          "sequence": "Quote+Backslash"
+          ]
         },
         {
           "char": "Ç",
@@ -580,8 +577,7 @@ export const esEsIsoWindows: KeyboardLayout = {
             [
               "CapsLock"
             ]
-          ],
-          "sequence": "Quote+Backslash"
+          ]
         },
         {
           "char": "}",
@@ -717,6 +713,16 @@ export const esEsIsoWindows: KeyboardLayout = {
               "ShiftLeft"
             ]
           ]
+        },
+        {
+          "char": "~",
+          "modifiers": [
+            [
+              "ControlLeft",
+              "AltRight"
+            ]
+          ],
+          "isDead": true
         }
       ]
     },
@@ -733,15 +739,6 @@ export const esEsIsoWindows: KeyboardLayout = {
           "modifiers": [
             [
               "ShiftLeft"
-            ]
-          ]
-        },
-        {
-          "char": "~",
-          "modifiers": [
-            [
-              "ControlLeft",
-              "AltRight"
             ]
           ]
         },
@@ -893,16 +890,6 @@ export const esEsIsoWindows: KeyboardLayout = {
     },
     "Quote": {
       "chars": [
-        {
-          "char": "̧",
-          "modifiers": [
-            [],
-            [
-              "ShiftLeft"
-            ]
-          ],
-          "isDead": true
-        },
         {
           "char": "́",
           "modifiers": [

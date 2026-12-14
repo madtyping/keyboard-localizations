@@ -1,5 +1,5 @@
 import {isoPhysicalLayout} from '../physicalLayouts';
-import type {KeyboardLayout} from '../types';
+import type {KeyboardLayout} from '../types.js';
 
 export const csCzIsoWindows: KeyboardLayout = {
   "label": "Czech (Czech Republic) - ISO (windows)",
@@ -22,7 +22,8 @@ export const csCzIsoWindows: KeyboardLayout = {
             [
               "ShiftLeft"
             ]
-          ]
+          ],
+          "isDead": true
         }
       ]
     },
@@ -119,6 +120,16 @@ export const csCzIsoWindows: KeyboardLayout = {
               "CapsLock"
             ]
           ]
+        },
+        {
+          "char": "˘",
+          "modifiers": [
+            [
+              "ControlLeft",
+              "AltRight"
+            ]
+          ],
+          "isDead": true
         }
       ]
     },
@@ -147,22 +158,14 @@ export const csCzIsoWindows: KeyboardLayout = {
           ]
         },
         {
-          "char": "˘",
-          "modifiers": [
-            [
-              "ControlLeft",
-              "AltRight"
-            ]
-          ]
-        },
-        {
           "char": "°",
           "modifiers": [
             [
               "ControlLeft",
               "AltRight"
             ]
-          ]
+          ],
+          "isDead": true
         }
       ]
     },

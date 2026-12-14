@@ -4,9 +4,13 @@ import { resolve } from 'path'
 export default defineConfig({
   build: {
     lib: {
-      entry: resolve(import.meta.dirname, 'src/index.ts'),
+      entry: {
+        index: resolve(import.meta.dirname, 'src/index.ts'),
+        core: resolve(import.meta.dirname, 'src/core.ts'),
+        presets: resolve(import.meta.dirname, 'src/presets.ts'),
+      },
       name: 'KeyboardLocalizations',
-      fileName: (format) => format === 'cjs' ? 'index.cjs' : 'index.es.js',
+      fileName: (format, entryName) => `${entryName}.${format === 'cjs' ? 'cjs' : 'es.js'}`,
       formats: ['es', 'cjs']
     },
     rollupOptions: {

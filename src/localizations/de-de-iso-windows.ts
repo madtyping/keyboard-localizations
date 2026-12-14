@@ -1,5 +1,5 @@
 import {isoPhysicalLayout} from '../physicalLayouts';
-import type {KeyboardLayout} from '../types';
+import type {KeyboardLayout} from '../types.js';
 
 export const deDeIsoWindows: KeyboardLayout = {
   "label": "German (Germany) - ISO (windows)",
@@ -471,13 +471,6 @@ export const deDeIsoWindows: KeyboardLayout = {
       "chars": [
         {
           "char": "̂",
-          "modifiers": [
-            []
-          ],
-          "isDead": true
-        },
-        {
-          "char": "̈",
           "modifiers": [
             []
           ],
@@ -1081,8 +1074,7 @@ export const deDeIsoWindows: KeyboardLayout = {
           "char": "ü",
           "modifiers": [
             []
-          ],
-          "sequence": "Equal+BracketLeft"
+          ]
         },
         {
           "char": "Ü",
@@ -1101,13 +1093,6 @@ export const deDeIsoWindows: KeyboardLayout = {
       "chars": [
         {
           "char": "́",
-          "modifiers": [
-            []
-          ],
-          "isDead": true
-        },
-        {
-          "char": "̈",
           "modifiers": [
             []
           ],
@@ -1151,8 +1136,7 @@ export const deDeIsoWindows: KeyboardLayout = {
           "char": "ä",
           "modifiers": [
             []
-          ],
-          "sequence": "Equal+Quote"
+          ]
         },
         {
           "char": "Ä",
